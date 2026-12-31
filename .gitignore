@@ -1,0 +1,8 @@
+*.bin
+*.scr
+*.sym
+*.tzx
+*.tap
+*.tsx
+fuentes/*.cas
+__pycache__/
