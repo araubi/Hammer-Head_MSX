@@ -2,6 +2,10 @@
 
 # Hammer Head MSX
 
+<img src="capturas/portada.png" alt="Hammer Head のパッケージ" width="250">
+
+*Amstrad CPC ディスク版のパッケージ。作者：Ángel Luis Sánchez*
+
 **Hammer Head**（Postum Soft / Zigurat Software、1992年）の MSX 移植版です。ZX Spectrum 版をもとに作りました。RAM 64 KB の MSX で動きます。
 
 1992年に MSX 版が存在しましたが、現存するコピーは知られていません。この移植版は新しく作ったもので、失われた MSX 版そのものでも、その再現でもありません。
@@ -100,5 +104,5 @@ python3 ../herramientas/cinta.py cargador.bin hh_msx.bin pantalla.bin HammerHead
 
 - Python のツール：MIT ライセンス（[`LICENSE`](LICENSE)）
 - ドキュメント、アセンブラのソース、スクリーンショット：CC BY-NC-SA 4.0（[`LICENSE-DOCS`](LICENSE-DOCS)）
-- Hammer Head のプログラム、グラフィック、マップの権利は各権利者にあります。`releases/` のテープにはこれらが含まれます。このプロジェクトは権利者とは関係がなく、非営利です。
+- Hammer Head のパッケージアート、プログラム、グラフィック、マップの権利は各権利者にあります。`releases/` のテープにはこれらが含まれます。このプロジェクトは権利者とは関係がなく、非営利です。
 - 権利者から依頼があれば、このコンテンツを削除します。Issue を開いてください。

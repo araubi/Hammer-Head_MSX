@@ -2,6 +2,10 @@
 
 # Hammer Head MSX
 
+<img src="capturas/portada.png" alt="Portada de Hammer Head" width="250">
+
+*Portada de la edición en disco para Amstrad CPC. Autor: Ángel Luis Sánchez.*
+
 Conversión a MSX de **Hammer Head** (Postum Soft / Zigurat Software, 1992), hecha a partir de la versión de ZX Spectrum. Funciona en cualquier MSX con 64 KB de RAM.
 
 En 1992 hubo una versión de MSX, pero no se conoce ninguna copia. Esta conversión es nueva: no es la versión perdida ni la imita.
@@ -100,5 +104,5 @@ Fuentes: [Computer Emuzone](https://computeremuzone.com/ficha/745/hammer-head), 
 
 - Herramientas en Python: licencia MIT ([`LICENSE`](LICENSE)).
 - Documentación, fuentes en ensamblador y capturas: CC BY-NC-SA 4.0 ([`LICENSE-DOCS`](LICENSE-DOCS)).
-- Hammer Head, su código, sus gráficos y sus mapas son de sus titulares. La cinta de `releases/` contiene ese material. Este proyecto no tiene relación con ellos ni ánimo de lucro.
+- Hammer Head, su portada, su código, sus gráficos y sus mapas son de sus titulares. La cinta de `releases/` contiene ese material. Este proyecto no tiene relación con ellos ni ánimo de lucro.
 - Si algún titular de derechos lo pide, este contenido se retira. Para pedirlo, abre una incidencia.
