@@ -27,7 +27,7 @@ An MSX version existed in 1992, but no copy is known. This conversion is new. It
 
 If a read error occurs, the border becomes red and the load stops. In that case, reset the MSX, rewind the tape and load again.
 
-Tested in openMSX with C-BIOS. The tape load was tested with a simulation of the BIOS routines.
+The load takes about 3 minutes. Tested in openMSX with Sony HB-20P (MSX1), Philips VG-8020 (MSX1) and Sony HB-F900 (MSX2). Not tested on a real MSX.
 
 ## Controls
 
@@ -37,6 +37,8 @@ Tested in openMSX with C-BIOS. The tape load was tested with a simulation of the
 | Fire, and select in the menu | SPACE | button 1 |
 
 The keyboard and the joystick work at the same time. The REDEFINE option of the menu changes the five keys.
+
+At the start of a level, a sign shows its number. Press SPACE to continue.
 
 ## The conversion
 

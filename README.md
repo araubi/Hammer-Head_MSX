@@ -27,7 +27,7 @@ En 1992 hubo una versión de MSX, pero no se conoce ninguna copia. Esta conversi
 
 Si hay un error de lectura, el borde se pone rojo y la carga se detiene. En ese caso, reinicia el MSX, rebobina la cinta y repite la carga.
 
-Probado en openMSX con C-BIOS. La carga de la cinta se ha probado con una simulación de las rutinas de la BIOS.
+La carga dura unos 3 minutos. Probado en openMSX con Sony HB-20P (MSX1), Philips VG-8020 (MSX1) y Sony HB-F900 (MSX2). No se ha probado en un MSX real.
 
 ## Controles
 
@@ -37,6 +37,8 @@ Probado en openMSX con C-BIOS. La carga de la cinta se ha probado con una simula
 | Disparar y elegir en el menú | ESPACIO | botón 1 |
 
 El teclado y el joystick funcionan a la vez. La opción REDEFINE del menú cambia las cinco teclas.
+
+Al empezar una fase aparece un cartel con su número. Pulsa ESPACIO para continuar.
 
 ## La conversión
 
